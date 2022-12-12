@@ -7,7 +7,7 @@ crontab -e
 cronからnpmコマンドが動かせなかったため、nodeにきりかえている。
 調べればできそうだが、npmでもnodeでもどっちでもいいかな...
 ```
-*/10 * * * * /home/pi/.nodebrew/current/bin/node ~/dev/Yaimafuni-Backend/src/index.js
+*/10 * * * * /home/pi/.nodebrew/current/bin/node ~/dev/yaimafuni-batch/src/index.js
 ```
 
 ### cronコマンド
